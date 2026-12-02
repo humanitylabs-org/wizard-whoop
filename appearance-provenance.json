@@ -4,7 +4,7 @@
   "origin_repo": "https://github.com/humanitylabs-org/wizard-os",
   "revision": "625bfa54db6a2c47175422c60eacfa73cc5ad7d8",
   "source_thread": "wizard_1791807054943_dc70b2bccb22",
-  "license": "GPL-3.0-only",
+  "license": "MIT",
   "modified": false,
   "files": {
     "style/tokens.css": {

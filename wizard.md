@@ -7,7 +7,7 @@ category: system
 version: 0.2.9
 summary: Connect your WHOOP. Health and your other apps get read-only recovery, sleep, strain and workouts.
 tags: [data]
-license: GPL-3.0-only
+license: MIT
 icon: icon.png
 source: https://github.com/oscarhenrycollins/wizard-whoop
 runtime:
