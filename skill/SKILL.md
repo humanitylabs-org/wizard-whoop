@@ -1,7 +1,7 @@
 ---
 name: wizard-whoop
 description: Use when the owner asks about his WHOOP connection, WHOOP setup or sync. Health questions go to Health.
-version: 0.2.10
+version: 0.2.11
 author: Humanity Labs
 license: MIT
 metadata:
